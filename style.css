@@ -3,7 +3,7 @@
     --primary-color: #310000;
     --secondary-color: #ffffff;
     --accent-color: #007BFF;
-    --background-color: #f4f4f4;
+    --background-color: #dd8888;
     --font-color: #494646;
 }
 
@@ -195,4 +195,5 @@ button[type="submit"]:hover {
     .gallery {
         grid-template-columns: 1fr;
     }
+
 }
